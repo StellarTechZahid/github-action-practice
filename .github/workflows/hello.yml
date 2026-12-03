@@ -1,0 +1,50 @@
+# Workflows
+#shoud ahave a name
+
+name: Hello
+on:
+
+
+   workflow_dispatch
+   
+
+
+
+#jobbs
+
+#shoudl be inside a workflow
+
+jobs:
+   say: hello
+       -runs-on: ubutnu-latest
+   
+
+       steps:
+        - name: say hello to everyone
+        - run: echo'HELLO DOSTO'
+        
+ 
+
+
+#stages
+
+#should be inside a jobs
+
+# actions
+#should be inside a stage 
+
+
+
+
+
+
+name: Hello World
+
+on: [push, workflow_dispatch]
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print greeting
+        run: echo "Hello, World!"
