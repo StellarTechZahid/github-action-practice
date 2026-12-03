@@ -1,4 +1,4 @@
-naname: cicd
+name: cicd
 
 on:
   workflow_dispatch:
@@ -32,4 +32,5 @@ jobs:
 
       - name: Deploy application
         run: echo "Deploying to production..."
+
 
