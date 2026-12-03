@@ -1,4 +1,4 @@
-name: cicd
+naname: cicd
 
 on:
   workflow_dispatch:
@@ -17,12 +17,19 @@ jobs:
     runs-on: ubuntu-latest
     needs: build
     steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
       - name: Run tests
         run: echo "Running tests..."
 
   deploy:
     runs-on: ubuntu-latest
-    needs: test
+    needs: [build, test]
     steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
       - name: Deploy application
         run: echo "Deploying to production..."
+
